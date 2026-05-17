@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizontal Navigation Bar Assignment</title>
+
+    <style>
+        /* Remove default spacing */
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            line-height: 1.6;
+        }
+
+        /* Assignment container */
+        .container{
+            width: 90%;
+            max-width: 1000px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1, h2{
+            margin-bottom: 15px;
+            color: #1e293b;
+        }
+
+        p{
+            margin-bottom: 15px;
+        }
+
+        ul{
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        /* Navbar styling */
+        .navbar{
+            background-color: #1e293b;
+            padding: 15px 30px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            border-radius: 8px;
+            margin-top: 20px;
+            margin-bottom: 30px;
+        }
+
+        /* Logo */
+        .logo{
+            color: white;
+            font-size: 24px;
+        }
+
+        /* Navigation links */
+        .nav-links{
+            list-style: none;
+
+            display: flex;
+            gap: 20px;
+        }
+
+        /* Links */
+        .nav-links a{
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+
+            transition: 0.3s;
+        }
+
+        /* Hover effect */
+        .nav-links a:hover{
+            color: #38bdf8;
+        }
+
+        /* Code section */
+        .code-box{
+            background-color: #0f172a;
+            color: #e2e8f0;
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin-top: 15px;
+            margin-bottom: 25px;
+        }
+
+        pre{
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Horizontal Navigation Bar Using HTML and CSS</h1>
+
+        <h2>Objective</h2>
+        <p>
+            The objective of this assignment is to create a horizontal navigation bar using HTML and CSS.
+            A navigation bar helps users move between different sections of a website.
+        </p>
+
+        <h2>Introduction</h2>
+        <p>
+            A navigation bar (navbar) is an important part of web design. It usually appears at the top
+            of a webpage and contains links such as Home, About, Services, Gallery, and Contact.
+        </p>
+
+        <p>
+            In this assignment, HTML is used to create the structure of the navigation bar,
+            while CSS is used to style and arrange the links horizontally.
+        </p>
+
+        <h2>Technologies Used</h2>
+        <ul>
+            <li>HTML (HyperText Markup Language) is used to create the structure of a webpage.</li>
+            <li>CSS (Cascading Style Sheets) is used to style the webpage.</li>
+        </ul>
+
+        <h2>Output Preview</h2>
+
+        <!-- Navbar Example -->
+        <nav class="navbar">
+
+            <h1 class="logo">My Website</h1>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+        </nav>
+
+        <h2>Complete HTML and CSS Code</h2>
+
+        <div class="code-box">
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Horizontal Navbar&lt;/title&gt;
+
+    &lt;style&gt;
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .navbar{
+            background-color: #1e293b;
+            padding: 15px 30px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo{
+            color: white;
+            font-size: 24px;
+        }
+
+        .nav-links{
+            list-style: none;
+
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a{
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover{
+            color: #38bdf8;
+        }
+
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+    &lt;nav class="navbar"&gt;
+
+        &lt;h1 class="logo"&gt;My Website&lt;/h1&gt;
+
+        &lt;ul class="nav-links"&gt;
+            &lt;li&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href="#"&gt;About&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href="#"&gt;Services&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href="#"&gt;Gallery&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href="#"&gt;Contact&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+
+    &lt;/nav&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+        </div>
+
+        <h2>Code Explanation</h2>
+        <ul>
+            <li><b>display: flex;</b> makes the navigation items appear horizontally.</li>
+            <li><b>justify-content: space-between;</b> places the logo on one side and the links on the other side.</li>
+            <li><b>align-items: center;</b> aligns items vertically in the center.</li>
+            <li><b>:hover</b> changes the link color when the mouse pointer moves over it.</li>
+        </ul>
+
+        <h2>Advantages of a Navigation Bar</h2>
+        <ul>
+            <li>Improves website navigation</li>
+            <li>Makes webpages organized</li>
+            <li>Enhances user experience</li>
+            <li>Gives a professional appearance</li>
+        </ul>
+
+        <h2>Conclusion</h2>
+        <p>
+            In this assignment, a horizontal navigation bar was created using HTML and CSS.
+            HTML was used for the webpage structure, while CSS was used for styling and layout.
+            The project demonstrates how navigation menus are designed in modern websites.
+        </p>
+
+    </div>
+
+</body>
+</html>
